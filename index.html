@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preeti Yadav | Fresher — Portfolio &amp; Resume</title>
+  <meta name="description" content="Preeti Yadav — BCA graduate and fresher with hands-on internship experience in software testing (SDLC/STLC, test case design, bug reporting). Open to entry-level roles across technical and non-technical domains. Portfolio & resume." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Decorative background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <span class="loader-mark">PY</span>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">PY</span>
+        <span class="logo-text">Preeti Yadav</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-nav>Home</a></li>
+          <li><a href="#about" class="nav-link" data-nav>About</a></li>
+          <li><a href="#skills" class="nav-link" data-nav>Skills</a></li>
+          <li><a href="#experience" class="nav-link" data-nav>Experience</a></li>
+          <li><a href="#projects" class="nav-link" data-nav>Projects</a></li>
+          <li><a href="#education" class="nav-link" data-nav>Education</a></li>
+          <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="assets/Preeti_Yadav_Resume.pdf" class="btn btn-sm btn-primary" download>Resume</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow reveal"><span class="dot-pulse"></span> Open to Work &mdash; Fresher</p>
+          <h1 class="reveal">
+            Hi, I'm <span class="text-gradient">Preeti Yadav</span>
+          </h1>
+          <h2 class="hero-role reveal">
+            <span id="typed"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-desc reveal">
+            A detail-oriented, quick-learning fresher with a <strong>BCA</strong> in Computer Science
+            and hands-on internship experience in software testing &mdash; <strong>SDLC</strong>,
+            <strong>STLC</strong>, test case design and defect tracking. I bring strong communication,
+            problem-solving and a process-driven mindset to any role, technical or non-technical,
+            and I'm genuinely excited to learn on the job.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Let's Connect</a>
+          </div>
+          <div class="hero-meta reveal">
+            <span>📍 Patel Nagar, New Delhi</span>
+            <span>🎓 BCA, Computer Science</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="avatar-card">
+            <div class="avatar-ring">
+              <div class="avatar-circle">
+                <svg class="avatar-illustration" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrated avatar of Preeti Yadav">
+                  <ellipse class="av-hair" cx="100" cy="92" rx="54" ry="62"/>
+                  <path class="av-blazer" d="M18,200 C18,155 55,132 100,132 C145,132 182,155 182,200 Z"/>
+                  <rect class="av-skin" x="86" y="120" width="28" height="28" rx="10"/>
+                  <path class="av-collar" d="M83,136 L100,168 L117,136 Z"/>
+                  <ellipse class="av-skin" cx="100" cy="86" rx="44" ry="48"/>
+                  <path class="av-hair" d="M58,68 Q100,44 142,68 L140,88 Q100,62 60,88 Z"/>
+                  <circle class="av-hair" cx="100" cy="26" r="15"/>
+                  <ellipse class="av-blush" cx="76" cy="106" rx="8" ry="5"/>
+                  <ellipse class="av-blush" cx="124" cy="106" rx="8" ry="5"/>
+                  <ellipse class="av-eye" cx="84" cy="92" rx="4" ry="5"/>
+                  <ellipse class="av-eye" cx="116" cy="92" rx="4" ry="5"/>
+                  <path class="av-smile" d="M88,112 Q100,120 112,112"/>
+                  <circle class="av-earring" cx="57" cy="100" r="3.5"/>
+                  <circle class="av-earring" cx="143" cy="100" r="3.5"/>
+                </svg>
+              </div>
+            </div>
+            <span class="float-chip chip-1">🎓 BCA Graduate</span>
+            <span class="float-chip chip-2">🤝 Quick Learner</span>
+            <span class="float-chip chip-3">✅ Detail-Oriented</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-tag reveal">About Me</p>
+        <h2 class="section-title reveal">A fresher ready to learn, adapt and deliver.</h2>
+
+        <div class="about-grid">
+          <p class="about-copy reveal">
+            I'm a fresher based in New Delhi with a <strong>BCA in Computer Science</strong>, looking to
+            start my career with a team where I can learn quickly and contribute meaningfully &mdash; in
+            any role, technical or non-technical. During my internship at
+            <strong>Stratosphere IT Services</strong>, I trained in manual software testing, covering the
+            full SDLC &amp; STLC, writing and executing test cases, and logging &amp; tracking defects in
+            JIRA. I worked on functional, regression and re-testing, and picked up basic exposure to
+            accessibility testing using the NVDA screen reader.
+            <br /><br />
+            Beyond the technical exposure, this experience sharpened skills that apply everywhere &mdash;
+            attention to detail, clear documentation, structured thinking and follow-through. I'm now
+            looking for an entry-level opportunity where I can keep learning and add real value, whatever
+            the role.
+          </p>
+
+          <div class="about-stats reveal">
+            <div class="stat-card">
+              <span class="stat-num" data-count="2">0</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-count="3">0</span>
+              <span class="stat-label">Months Internship</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-count="6">0</span>
+              <span class="stat-label">Skills Practiced</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-count="1">0</span>
+              <span class="stat-label">BCA Degree</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <p class="section-tag reveal">Skills</p>
+        <h2 class="section-title reveal">What I bring to a team</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">🤝</div>
+            <h3>Core Strengths</h3>
+            <ul class="skill-tags">
+              <li>Communication</li>
+              <li>Adaptability &amp; Quick Learning</li>
+              <li>Problem Solving</li>
+              <li>Team Collaboration</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🧪</div>
+            <h3>Testing Fundamentals</h3>
+            <ul class="skill-tags">
+              <li>Software Testing</li>
+              <li>SDLC &amp; STLC</li>
+              <li>Test Case Design</li>
+              <li>Test Assurance</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🐞</div>
+            <h3>Testing Practice</h3>
+            <ul class="skill-tags">
+              <li>Regression Testing</li>
+              <li>Functional Testing</li>
+              <li>Bug Reporting</li>
+              <li>Re-testing</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🛠️</div>
+            <h3>Tools &amp; Process</h3>
+            <ul class="skill-tags">
+              <li>JIRA</li>
+              <li>Software Quality</li>
+              <li>Testing Process</li>
+              <li>NVDA (Accessibility)</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">💻</div>
+            <h3>Web Basics</h3>
+            <ul class="skill-tags">
+              <li>HTML</li>
+              <li>CSS (Basic)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="skill-bars reveal">
+          <div class="bar-row">
+            <div class="bar-label"><span>Communication &amp; Collaboration</span><span>90%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="90"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>Adaptability &amp; Quick Learning</span><span>90%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="90"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>Manual Testing</span><span>90%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="90"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>Test Case Design &amp; Documentation</span><span>85%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>Bug Tracking (JIRA)</span><span>80%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="80"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>Regression &amp; Functional Testing</span><span>85%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="85"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>HTML &amp; CSS</span><span>60%</span></div>
+            <div class="bar-track"><div class="bar-fill" data-width="60"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="section-tag reveal">Experience</p>
+        <h2 class="section-title reveal">Where I've trained</h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <h3>Testing Trainee &middot; Internship</h3>
+                <span class="timeline-date">Oct 2025 &ndash; Dec 2025</span>
+              </div>
+              <p class="timeline-org">Stratosphere IT Services, Noida</p>
+              <ul class="timeline-list">
+                <li>Trained in manual software testing concepts including SDLC &amp; STLC.</li>
+                <li>Performed test case writing and execution based on given requirements.</li>
+                <li>Identified, logged, and tracked bugs using JIRA.</li>
+                <li>Worked on functional testing, regression testing, and re-testing.</li>
+                <li>Gained basic exposure to accessibility testing using the NVDA screen reader.</li>
+                <li>Collaborated with team members to understand application flow and test scenarios.</li>
+                <li>Prepared simple test reports and defect documentation under senior testers.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <p class="section-tag reveal">Projects</p>
+        <h2 class="section-title reveal">Things I've worked on</h2>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-icon">🛒</span>
+              <span class="project-badge">Manual Testing</span>
+            </div>
+            <h3>E-Commerce Website Testing</h3>
+            <p>
+              End-to-end manual testing of an online shopping website covering Login, Registration,
+              Product Search, Add to Cart, Checkout and Payment modules.
+            </p>
+            <ul class="project-points">
+              <li>Prepared test cases and executed functional testing</li>
+              <li>Reported bugs and tracked them using Excel</li>
+              <li>Performed positive &amp; negative testing and UI validation</li>
+            </ul>
+            <div class="project-tags">
+              <span>Functional Testing</span>
+              <span>Test Cases</span>
+              <span>UI Validation</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-icon">🍔</span>
+              <span class="project-badge">Manual Testing</span>
+            </div>
+            <h3>Mobile App Testing &mdash; Food Delivery App</h3>
+            <p>
+              Sample project testing core mobile app flows: Sign Up, Login, Restaurant Search, Order
+              Placement and Order Tracking.
+            </p>
+            <ul class="project-points">
+              <li>Performed compatibility testing across different screen sizes</li>
+              <li>Checked UI, usability and error handling</li>
+              <li>Validated end-to-end order flow from search to delivery</li>
+            </ul>
+            <div class="project-tags">
+              <span>Compatibility Testing</span>
+              <span>Usability</span>
+              <span>Error Handling</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <p class="section-tag reveal">Education</p>
+        <h2 class="section-title reveal">Academic background</h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <h3>Bachelor of Computer Application (BCA)</h3>
+                <span class="timeline-date">Aug 2022 &ndash; Jul 2025</span>
+              </div>
+              <p class="timeline-org">Maharshi Dayanand University, Rohtak, Haryana</p>
+              <p class="timeline-desc">Specialization in Computer Science &mdash; built a strong foundation in programming logic, structured problem-solving and application design that now underpins my work across roles.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <p class="section-tag reveal">Contact</p>
+        <h2 class="section-title reveal">Let's work together</h2>
+        <p class="contact-sub reveal">
+          I'm actively looking for an entry-level opportunity, technical or non-technical &mdash; Software
+          Testing / QA is one path, but I'm open to any role that's the right fit. Feel free to reach out
+          &mdash; I usually reply within a day.
+        </p>
+
+        <div class="contact-grid">
+          <a class="contact-card reveal" href="mailto:yaduvanshi.preeti2000@gmail.com">
+            <span class="contact-icon">✉️</span>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">yaduvanshi.preeti2000@gmail.com</span>
+          </a>
+          <a class="contact-card reveal" href="tel:+919582995673">
+            <span class="contact-icon">📞</span>
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+91 95829 95673</span>
+          </a>
+          <div class="contact-card reveal">
+            <span class="contact-icon">📍</span>
+            <span class="contact-label">Location</span>
+            <span class="contact-value">Patel Nagar, New Delhi</span>
+          </div>
+        </div>
+
+        <div class="contact-cta reveal">
+          <a href="mailto:yaduvanshi.preeti2000@gmail.com?subject=Job%20Opportunity%20for%20Preeti%20Yadav" class="btn btn-primary btn-lg">Send Me an Email</a>
+          <a href="assets/Preeti_Yadav_Resume.pdf" class="btn btn-outline btn-lg" download>Download Resume</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Preeti Yadav. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-top" id="backTop" aria-label="Back to top">↑ Top</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
